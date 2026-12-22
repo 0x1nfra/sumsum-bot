@@ -1,3 +1,5 @@
+> **Status: paused (December 2026).** Not under active development. The code is kept here for reference.
+
 **Why this project exists**
 
 I kept seeing posts about passive income from Polymarket bots and wanted to know if the edge was real — not theoretically, but with my own money on the line. Polymarket's CLOB API is fully open, retail crowds demonstrably misprice binary outcomes against authoritative data sources, and I had $75 and a hypothesis worth testing.
@@ -6,7 +8,7 @@ I kept seeing posts about passive income from Polymarket bots and wanted to know
 
 # Sumsum Bot
 
-Work in progress — weather strategy and paper-trading runtime are implemented; live execution is locked behind a 2-week forward-test gate. Sumsum Bot is a Python bot that scans Polymarket prediction markets, computes edge against NOAA weather forecasts, and sizes trades with quarter-Kelly criterion and hard kill switches. The stack is pure Python 3.11+ stdlib (zero runtime dependencies), SQLite for all persistence, and Polymarket's CLOB REST API plus NOAA's free weather API as the two external signal sources. The most deliberate engineering choice: no real capital touches the system until it clears a 2-week continuous paper-trading forward test — backtests overfit, forward tests don't.
+Paused — weather strategy and paper-trading runtime are implemented; live execution is locked behind a 2-week forward-test gate. Sumsum Bot is a Python bot that scans Polymarket prediction markets, computes edge against NOAA weather forecasts, and sizes trades with quarter-Kelly criterion and hard kill switches. The stack is pure Python 3.11+ stdlib (zero runtime dependencies), SQLite for all persistence, and Polymarket's CLOB REST API plus NOAA's free weather API as the two external signal sources. The most deliberate engineering choice: no real capital touches the system until it clears a 2-week continuous paper-trading forward test — backtests overfit, forward tests don't.
 
 ---
 

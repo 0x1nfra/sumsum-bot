@@ -12,21 +12,21 @@
 
 ### Weather Signal
 
-- [ ] **WEAT-01**: Operator can fetch NOAA forecast data for each candidate weather market using the correct location and resolution window.
-- [ ] **WEAT-02**: Operator can calculate the implied weather-side edge versus Polymarket pricing using explicit strategy rules.
-- [ ] **WEAT-03**: Operator can inspect the forecast inputs and computed edge that caused a signal to fire or be rejected.
+- [x] **WEAT-01**: Operator can fetch NOAA forecast data for each candidate weather market using the correct location and resolution window.
+- [x] **WEAT-02**: Operator can calculate the implied weather-side edge versus Polymarket pricing using explicit strategy rules.
+- [x] **WEAT-03**: Operator can inspect the forecast inputs and computed edge that caused a signal to fire or be rejected.
 
 ### Risk and Sizing
 
-- [ ] **RISK-01**: Operator can apply bankroll-based position sizing using the configured Kelly fraction and per-trade exposure caps.
-- [ ] **RISK-02**: Operator can enforce kill switches for conditions such as max drawdown, loss streaks, or invalid market conditions.
-- [ ] **RISK-03**: Operator can review why a candidate trade was blocked by risk controls.
+- [x] **RISK-01**: Operator can apply bankroll-based position sizing using the configured Kelly fraction and per-trade exposure caps.
+- [x] **RISK-02**: Operator can enforce kill switches for conditions such as max drawdown, loss streaks, or invalid market conditions.
+- [x] **RISK-03**: Operator can review why a candidate trade was blocked by risk controls.
 
 ### Paper Trading
 
-- [ ] **PAPR-01**: Operator can run the bot in paper-trading mode without sending live orders.
-- [ ] **PAPR-02**: Operator can simulate order entry, open-position tracking, and market resolution for weather trades.
-- [ ] **PAPR-03**: Operator can measure bankroll change, PnL percentage, and recovery from drawdown over a 2-week forward test.
+- [x] **PAPR-01**: Operator can run the bot in paper-trading mode without sending live orders.
+- [x] **PAPR-02**: Operator can simulate order entry, open-position tracking, and market resolution for weather trades.
+- [x] **PAPR-03**: Operator can measure bankroll change, PnL percentage, and recovery from drawdown over a 2-week forward test.
 
 ### Observability
 
@@ -72,15 +72,15 @@
 |-------------|-------|--------|
 | DISC-01 | Phase 1 | Pending |
 | DISC-02 | Phase 1 | Pending |
-| WEAT-01 | Phase 2 | Pending |
-| WEAT-02 | Phase 2 | Pending |
-| WEAT-03 | Phase 2 | Pending |
-| RISK-01 | Phase 3 | Pending |
-| RISK-02 | Phase 3 | Pending |
-| RISK-03 | Phase 3 | Pending |
-| PAPR-01 | Phase 4 | Pending |
-| PAPR-02 | Phase 4 | Pending |
-| PAPR-03 | Phase 4 | Pending |
+| WEAT-01 | Phase 2 | Complete |
+| WEAT-02 | Phase 2 | Complete |
+| WEAT-03 | Phase 2 | Complete |
+| RISK-01 | Phase 3 | Complete |
+| RISK-02 | Phase 3 | Complete |
+| RISK-03 | Phase 3 | Complete |
+| PAPR-01 | Phase 4 | Complete |
+| PAPR-02 | Phase 4 | Complete |
+| PAPR-03 | Phase 4 | Complete |
 | OBSV-01 | Phase 5 | Pending |
 | OBSV-02 | Phase 5 | Pending |
 | OBSV-03 | Phase 5 | Pending |
@@ -95,4 +95,4 @@
 
 ---
 *Requirements defined: 2026-04-17*
-*Last updated: 2026-04-17 after initial definition*
+*Last updated: 2026-04-20 after Phase 04 completion*
